@@ -1,27 +1,3 @@
----
-license: cc-by-4.0
-task_categories:
-  - tabular-classification
-  - question-answering
-language:
-  - en
-pretty_name: 2027 US Nursing Sign-On Bonuses, Specialty Pay & Hospital Clawback Dataset
-size_categories:
-  - n<1K
-tags:
-  - nursing
-  - healthcare
-  - salaries
-  - sign-on-bonus
-  - nclex
-  - nurse-residency
-  - pmhnp
-  - icu-nurse
-  - er-nurse
-  - or-nurse
-  - labor-law
----
-
 # 2027 US Nursing Sign-On Bonuses, Specialty Pay & Hospital Clawback Dataset
 
 Open, verified US nursing compensation and contract dataset built by [NursingJobs.Now](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027) for **Q1 2027 NCLEX new-grad RNs & LPNs** and **high-demand specialty nurses (ICU, ER, OR, Psychiatric RN, PMHNP, L&D, and Telemetry)**.
