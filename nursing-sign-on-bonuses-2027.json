@@ -2,7 +2,7 @@
   "name": "2027 US Nursing Sign-On Bonuses, Specialty Pay, Clawback Contracts & Q1 Residency Deadlines",
   "publisher": "NursingJobs.Now (O-mega Enterprise, Inc.)",
   "license": "CC BY 4.0",
-  "built_on": "2026-12-25",
+  "built_on": "2026-12-29",
   "bls_period": "May 2025",
   "interactive_tool_url": "https://nursingjobs.now/sign-on-bonus-comparison",
   "mcp_endpoint": "https://nursingjobs.now/api/mcp",
@@ -11,7 +11,7 @@
     "tracks": 9,
     "hospital_contracts": 40,
     "stay_or_pay_rules": 29,
-    "upcoming_residency_windows": 88
+    "upcoming_residency_windows": 93
   },
   "tracks": [
     {
@@ -1462,6 +1462,30 @@
       "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
     },
     {
+      "employer": "Eisenhower Health",
+      "employer_slug": "eisenhower-health",
+      "state_code": "CA",
+      "place": "Rancho Mirage, CA",
+      "opens": "2026-12-28",
+      "closes": "2027-01-08",
+      "start_cohort": "February 22, 2027",
+      "application_window": "Open now, apply by Jan 8, 2027",
+      "note": "Units are added to its page through the whole window, so look more than once. California RN license needed.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
+    },
+    {
+      "employer": "MUSC Health",
+      "employer_slug": "musc-health",
+      "state_code": "SC",
+      "place": "Charleston, SC",
+      "opens": "",
+      "closes": "2027-01-13",
+      "start_cohort": "Spring 2027",
+      "application_window": "Apply by Jan 13, 2027",
+      "note": "Open now for intensive care, emergency, the children's heart center, Meduflex, intensive outpatient and perioperative units.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
+    },
+    {
       "employer": "VA Salt Lake City",
       "employer_slug": "va-salt-lake-city",
       "state_code": "UT",
@@ -1471,6 +1495,18 @@
       "start_cohort": "March 22, 2027",
       "application_window": "Apply by Jan 29, 2027",
       "note": "Five places, for BSN graduates. Applications are read as they arrive and can close before this day.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
+    },
+    {
+      "employer": "Sentara Health",
+      "employer_slug": "sentara-health",
+      "state_code": "VA",
+      "place": "Virginia and North Carolina",
+      "opens": "2026-11-01",
+      "closes": "2027-01-31",
+      "start_cohort": "2027",
+      "application_window": "Open now, apply by Jan 31, 2027",
+      "note": "Search its careers site for EARLY TALENT. New graduates it hires join its 6-month residency without a second application. Its hiring events are on January 5, 6 and 7.",
       "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
     },
     {
@@ -1495,6 +1531,18 @@
       "start_cohort": "February or March 2027",
       "application_window": "Open now, apply by Feb 5, 2027",
       "note": "Apply by January 8 to start in February, by February 5 to start in March.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
+    },
+    {
+      "employer": "MUSC Health",
+      "employer_slug": "musc-health",
+      "state_code": "SC",
+      "place": "Charleston, SC",
+      "opens": "",
+      "closes": "2027-02-17",
+      "start_cohort": "Spring 2027",
+      "application_window": "Apply by Feb 17, 2027",
+      "note": "Open now for adult acute care.",
       "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
     },
     {
@@ -1558,6 +1606,18 @@
       "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
     },
     {
+      "employer": "Atrium Health Wake Forest Baptist",
+      "employer_slug": "advocate-health",
+      "state_code": "NC",
+      "place": "Winston-Salem area, NC",
+      "opens": "2026-12-21",
+      "closes": "2027-05-01",
+      "start_cohort": "June to October 2027",
+      "application_window": "Open now, apply by May 1, 2027",
+      "note": "For Winston-Salem, High Point, Lexington, Wilkes and Davie. For April to October graduates.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
+    },
+    {
       "employer": "AdventHealth",
       "employer_slug": "adventhealth",
       "state_code": "FL",
@@ -1591,18 +1651,6 @@
       "start_cohort": "July 26, 2027",
       "application_window": "Apply by Jun 11, 2027",
       "note": "Five places, for BSN graduates. Applications are read as they arrive and can close before this day.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
-    },
-    {
-      "employer": "Eisenhower Health",
-      "employer_slug": "eisenhower-health",
-      "state_code": "CA",
-      "place": "Rancho Mirage, CA",
-      "opens": "2026-12-28",
-      "closes": "2027-01-08",
-      "start_cohort": "February 22, 2027",
-      "application_window": "Apply Dec 28, 2026 to Jan 8, 2027",
-      "note": "Units are added to its page through the whole window, so look more than once. California RN license needed.",
       "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
     },
     {
@@ -1982,6 +2030,18 @@
       "employer_slug": "advocate-health",
       "state_code": "IL",
       "place": "Illinois",
+      "opens": "2027-03-01",
+      "closes": "",
+      "start_cohort": "",
+      "application_window": "Applications open Mar 1, 2027",
+      "note": "The page gives no last day to apply. Current employees can apply from February 15.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-programs"
+    },
+    {
+      "employer": "Aurora Health Care",
+      "employer_slug": "advocate-health",
+      "state_code": "WI",
+      "place": "Wisconsin",
       "opens": "2027-03-01",
       "closes": "",
       "start_cohort": "",
