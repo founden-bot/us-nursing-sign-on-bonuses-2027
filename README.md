@@ -111,6 +111,7 @@ Full table in `q1-2027-nurse-residency-deadlines.csv` and live calendar at [nurs
 - [Compare 2,833 US Hospitals Side by Side (RN Wages, CMS Stars, PSLF)](https://nursingjobs.now/compare-hospitals?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027)
 - [January 2027 Travel Nurse Offer Verifier (vs Live Agency Pay & FY2027 GSA Caps)](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027)
 - [51-State RN/LPN License Reactivation & Refresher Guide](https://nursingjobs.now/reactivate-nursing-license?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027)
+- Open jobs by state, read every day: [registered nurse](https://github.com/founden-bot/Registered-Nurse-Jobs-2027), [nurse practitioner](https://github.com/founden-bot/Nurse-Practitioner-Jobs-2027), [LPN and LVN](https://github.com/founden-bot/LPN-LVN-Jobs-2027), [CNA and patient care technician](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027) and [travel nurse](https://github.com/founden-bot/Travel-Nurse-Jobs-2027) jobs
 - [Daily 2027 New-Grad Nurse Jobs & Residencies List on GitHub](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [US Nurse Contract Laws Open Dataset on GitHub](https://github.com/founden-bot/us-nurse-contract-laws)
 
