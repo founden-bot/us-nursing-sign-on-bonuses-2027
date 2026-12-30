@@ -11,7 +11,7 @@
     "tracks": 9,
     "hospital_contracts": 40,
     "stay_or_pay_rules": 29,
-    "upcoming_residency_windows": 138
+    "upcoming_residency_windows": 140
   },
   "tracks": [
     {
@@ -1447,7 +1447,7 @@
       "start_cohort": "February 15, 2027",
       "application_window": "Open now, apply by Dec 31, 2026",
       "note": "At CommonSpirit Memorial. Interviews run through January 8. The July program takes applications from February to early June, with no day given yet.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-tennessee-2026-10-05"
     },
     {
       "employer": "VA Altoona",
@@ -1459,7 +1459,7 @@
       "start_cohort": "March 1, 2027",
       "application_window": "Apply by Dec 31, 2026",
       "note": "For new BSN graduates. A year of paid training, all of it protected learning time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-altoona-2026-12-31"
     },
     {
       "employer": "VA Southern Nevada",
@@ -1469,9 +1469,9 @@
       "opens": "",
       "closes": "2026-12-31",
       "start_cohort": "late July 2027",
-      "application_window": "Apply by Dec 31, 2026",
-      "note": "The whole application must arrive by 5 p.m. For US citizens with a BSN or entry-level MSN and a GPA of 3.0.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply by Dec 31, 2026 at 5 pm PT",
+      "note": "The whole application must arrive by the deadline. For US citizens with a BSN or entry-level MSN and a GPA of 3.0.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-southern-nevada-2026-12-31"
     },
     {
       "employer": "MedStar Georgetown University Hospital",
@@ -1483,7 +1483,7 @@
       "start_cohort": "February 2027",
       "application_window": "Apply by Jan 1, 2027",
       "note": "Pays $42.00 an hour. For ADN, BSN and MSN graduates; with an ADN you enroll in a BSN program within a year of starting.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#medstar-health-georgetown-2027-01-01"
     },
     {
       "employer": "MedStar Washington Hospital Center",
@@ -1495,7 +1495,19 @@
       "start_cohort": "February 2027",
       "application_window": "Apply by Jan 1, 2027",
       "note": "Pays $41.37 an hour. For ADN, BSN and MSN graduates; with an ADN you enroll in a BSN program within a year of starting.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#medstar-health-washington-hospital-center-2027-01-01"
+    },
+    {
+      "employer": "ChristianaCare",
+      "employer_slug": "christianacare",
+      "state_code": "DE",
+      "place": "Newark, DE",
+      "opens": "",
+      "closes": "2027-01-05",
+      "start_cohort": "February 1 to August 30, 2027",
+      "application_window": "Apply by Jan 5, 2027",
+      "note": "Progressive care in Newark or Wilmington. The posting lists a two-year commitment, including 15 months on the hiring unit, and a $10,000 charge for leaving early.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#christianacare-2027-01-05"
     },
     {
       "employer": "Eisenhower Health",
@@ -1507,7 +1519,7 @@
       "start_cohort": "February 22, 2027",
       "application_window": "Open now, apply by Jan 8, 2027",
       "note": "Units are added to its page through the whole window, so look more than once. California RN license needed.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#eisenhower-health-2026-12-28"
     },
     {
       "employer": "MUSC Health",
@@ -1519,7 +1531,7 @@
       "start_cohort": "Spring 2027",
       "application_window": "Apply by Jan 13, 2027",
       "note": "Open now for intensive care, emergency, the children's heart center, Meduflex, intensive outpatient and perioperative units.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#musc-health-2027-01-13"
     },
     {
       "employer": "CommonSpirit Health",
@@ -1531,7 +1543,7 @@
       "start_cohort": "February 2027",
       "application_window": "Apply by Jan 14, 2027",
       "note": "At the CHI Health hospitals. Applications are read as they come in, so the first to apply are interviewed first.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-nebraska-2027-01-14"
     },
     {
       "employer": "CommonSpirit Health",
@@ -1543,7 +1555,7 @@
       "start_cohort": "February 2027",
       "application_window": "Apply by Jan 21, 2027",
       "note": "At CHI St. Alexius Health. You must have less than 12 months of experience as an RN.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-dakota-2027-01-21"
     },
     {
       "employer": "VA Salt Lake City",
@@ -1555,7 +1567,7 @@
       "start_cohort": "March 22, 2027",
       "application_window": "Apply by Jan 29, 2027",
       "note": "Five places, for BSN graduates. Applications are read as they arrive and can close before this day.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-salt-lake-city-2027-01-29"
     },
     {
       "employer": "Sentara Health",
@@ -1567,7 +1579,7 @@
       "start_cohort": "2027",
       "application_window": "Open now, apply by Jan 31, 2027",
       "note": "Search its careers site for EARLY TALENT. New graduates it hires join its 6-month residency without a second application. Its hiring events are on January 5, 6 and 7.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#sentara-health-2026-11-01"
     },
     {
       "employer": "AdventHealth",
@@ -1579,7 +1591,7 @@
       "start_cohort": "January or March 2027",
       "application_window": "Open now, apply by Feb 5, 2027",
       "note": "For Daytona Beach, DeLand, New Smyrna Beach, Palm Coast, Fish Memorial and Waterman.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-daytona-2026-10-05"
     },
     {
       "employer": "AdventHealth",
@@ -1591,7 +1603,7 @@
       "start_cohort": "February or March 2027",
       "application_window": "Open now, apply by Feb 5, 2027",
       "note": "Apply by January 8 to start in February, by February 5 to start in March.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-ocala-2026-10-19"
     },
     {
       "employer": "MUSC Health",
@@ -1603,7 +1615,7 @@
       "start_cohort": "Spring 2027",
       "application_window": "Apply by Feb 17, 2027",
       "note": "Open now for adult acute care.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#musc-health-2027-02-17"
     },
     {
       "employer": "VA Madison",
@@ -1615,7 +1627,7 @@
       "start_cohort": "August 23, 2027",
       "application_window": "Apply by Feb 19, 2027",
       "note": "For spring graduates with a BSN or direct-entry MSN. For US citizens.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-madison-2027-02-19"
     },
     {
       "employer": "VA Boise",
@@ -1627,7 +1639,7 @@
       "start_cohort": "July 25, 2027",
       "application_window": "Apply by Feb 26, 2027",
       "note": "For BSN and entry-level MSN graduates with a GPA of 3.0 or higher, in their first RN role. For US citizens.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-boise-2027-02-26"
     },
     {
       "employer": "AdventHealth",
@@ -1639,7 +1651,7 @@
       "start_cohort": "April 19, May 17 or June 28, 2027",
       "application_window": "Open now, apply by Mar 15, 2027",
       "note": "For Tampa, Wesley Chapel, North Pinellas, Riverview, Zephyrhills, Dade City, Sebring, Lake Wales and Port Charlotte, among others.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-west-florida-2026-12-15"
     },
     {
       "employer": "CommonSpirit Health",
@@ -1651,7 +1663,7 @@
       "start_cohort": "April 2027",
       "application_window": "Apply by Mar 26, 2027",
       "note": "At the CHI Health hospitals. Applications are read as they come in, so the first to apply are interviewed first.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-nebraska-2027-03-26"
     },
     {
       "employer": "VA Boston",
@@ -1663,7 +1675,7 @@
       "start_cohort": "September 7, 2027",
       "application_window": "Apply by Apr 1, 2027",
       "note": "For US citizens with a BSN or direct-entry MSN who hold an RN license by August 1. Due by the end of the working day.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-boston-2027-04-01"
     },
     {
       "employer": "VA Southern Arizona",
@@ -1675,7 +1687,7 @@
       "start_cohort": "August 2027",
       "application_window": "Apply by Apr 1, 2027",
       "note": "The same day every year, for this residency and for the VA's other one here, Transition to Practice. For US citizens.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-southern-arizona-2027-04-01"
     },
     {
       "employer": "Inova",
@@ -1687,7 +1699,7 @@
       "start_cohort": "",
       "application_window": "Open now, apply by Apr 30, 2027",
       "note": "For May graduates. Inova takes applications by the month you graduate, on the same days every year.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#inova-2026-12-15"
     },
     {
       "employer": "Atrium Health Wake Forest Baptist",
@@ -1699,7 +1711,7 @@
       "start_cohort": "June to October 2027",
       "application_window": "Open now, apply by May 1, 2027",
       "note": "For Winston-Salem, High Point, Lexington, Wilkes and Davie. For April to October graduates.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#advocate-health-triad-2026-12-21"
     },
     {
       "employer": "AdventHealth",
@@ -1711,7 +1723,7 @@
       "start_cohort": "April to June 2027",
       "application_window": "Open now, apply by May 14, 2027",
       "note": "Apply by March 5 to start in April, April 2 for May, May 14 for June.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-ocala-2026-12-21"
     },
     {
       "employer": "VA Montana",
@@ -1723,7 +1735,7 @@
       "start_cohort": "October 11, 2027",
       "application_window": "Apply by May 21, 2027",
       "note": "Open now. Packets sent by this day are read first. For BSN graduates of the last 12 months with no paid RN work yet. For US citizens.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-montana-2027-05-21"
     },
     {
       "employer": "CommonSpirit Health",
@@ -1735,7 +1747,7 @@
       "start_cohort": "June 2027",
       "application_window": "Apply by May 27, 2027",
       "note": "At CHI St. Alexius Health. You must have less than 12 months of experience as an RN.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-dakota-2027-05-27"
     },
     {
       "employer": "VA Salt Lake City",
@@ -1747,7 +1759,7 @@
       "start_cohort": "July 26, 2027",
       "application_window": "Apply by Jun 11, 2027",
       "note": "Five places, for BSN graduates. Applications are read as they arrive and can close before this day.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-salt-lake-city-2027-06-11"
     },
     {
       "employer": "CommonSpirit Health",
@@ -1759,7 +1771,7 @@
       "start_cohort": "July 2027",
       "application_window": "Apply by Jun 18, 2027",
       "note": "At the CHI Health hospitals. Applications are read as they come in, so the first to apply are interviewed first.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-nebraska-2027-06-18"
     },
     {
       "employer": "CommonSpirit Health",
@@ -1771,7 +1783,7 @@
       "start_cohort": "October 2027",
       "application_window": "Apply by Sep 3, 2027",
       "note": "At CHI St. Alexius Health. You must have less than 12 months of experience as an RN.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-dakota-2027-09-03"
     },
     {
       "employer": "VA Tennessee Valley",
@@ -1783,7 +1795,7 @@
       "start_cohort": "mid-August 2027",
       "application_window": "Apply Jan 1, 2027 to Jan 31, 2027",
       "note": "The weeks for priority review, for June graduates. Later applications are read while places remain.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-tennessee-valley-2027-01-01"
     },
     {
       "employer": "St. Jude Children's Research Hospital",
@@ -1795,7 +1807,7 @@
       "start_cohort": "late June 2027",
       "application_window": "Apply Jan 1, 2027 to Feb 1, 2027",
       "note": "For May BSN graduates. Have your résumé, unofficial transcripts and references ready before you submit.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#st-jude-childrens-research-hospital-2027-01-01"
     },
     {
       "employer": "VA Chicago",
@@ -1807,7 +1819,7 @@
       "start_cohort": "September 2027",
       "application_window": "Apply Jan 1, 2027 to May 14, 2027",
       "note": "At the Jesse Brown VA, the same days every year. For US citizens with a BSN or entry-level MSN earned in the year before the start.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-chicago-2027-01-01"
     },
     {
       "employer": "Kaiser Permanente",
@@ -1817,9 +1829,9 @@
       "opens": "2027-01-03",
       "closes": "2027-01-05",
       "start_cohort": "April 5, 2027",
-      "application_window": "Apply Jan 3, 2027 to Jan 5, 2027",
-      "note": "Hospital jobs across Northern California. RN license needed by March 28. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jan 3, 2027 to Jan 5, 2027 at 8:59 pm PT",
+      "note": "Hospital jobs across Northern California. RN license needed by March 28.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-northern-california-2027-01-03"
     },
     {
       "employer": "Nicklaus Children's Hospital",
@@ -1831,7 +1843,7 @@
       "start_cohort": "March 8, 2027",
       "application_window": "Apply Jan 3, 2027 to Jan 10, 2027",
       "note": "Applications can be sent on these days only.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#nicklaus-childrens-hospital-2027-01-03"
     },
     {
       "employer": "Keck Medicine of USC",
@@ -1843,7 +1855,7 @@
       "start_cohort": "April 5, 2027",
       "application_window": "Apply Jan 4, 2027 to Jan 10, 2027",
       "note": "A week to apply. For BSN graduates with a nursing GPA of 3.0. A second cohort begins each September.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#keck-medicine-of-usc-2027-01-04"
     },
     {
       "employer": "Pomona Valley Hospital Medical Center",
@@ -1855,7 +1867,7 @@
       "start_cohort": "March 22, 2027",
       "application_window": "Apply Jan 4, 2027 to Jan 10, 2027",
       "note": "For nurses with less than 12 months of experience. California RN license needed by the start. Look for job 19727 during the window.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#pomona-valley-hospital-medical-center-2027-01-04"
     },
     {
       "employer": "AdventHealth",
@@ -1867,7 +1879,7 @@
       "start_cohort": "May or June 2027",
       "application_window": "Apply Jan 4, 2027 to Apr 30, 2027",
       "note": "For Daytona Beach, DeLand, New Smyrna Beach, Palm Coast, Fish Memorial and Waterman.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-daytona-2027-01-04"
     },
     {
       "employer": "Atrium Health",
@@ -1879,7 +1891,7 @@
       "start_cohort": "June to October 2027",
       "application_window": "Apply Jan 4, 2027 to May 1, 2027",
       "note": "For April to October graduates. Current employees can apply a week earlier.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#advocate-health-charlotte-2027-01-04"
     },
     {
       "employer": "Atrium Health Navicent",
@@ -1891,7 +1903,7 @@
       "start_cohort": "June to October 2027",
       "application_window": "Apply Jan 4, 2027 to May 1, 2027",
       "note": "For April to October graduates. Current employees can apply a week earlier.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#advocate-health-macon-2027-01-04"
     },
     {
       "employer": "CommonSpirit Health",
@@ -1901,9 +1913,9 @@
       "opens": "2027-01-05",
       "closes": "",
       "start_cohort": "April 5, 2027",
-      "application_window": "Applications open Jan 5, 2027",
+      "application_window": "Applications open Jan 5, 2027, no deadline given",
       "note": "Opens for a few hours early in the morning, at Sierra Nevada Memorial Hospital and the Sacramento hospitals.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-california-sacramento-2027-01-05"
     },
     {
       "employer": "Renown Health",
@@ -1915,7 +1927,19 @@
       "start_cohort": "March 1 or May 10, 2027",
       "application_window": "Apply Jan 8, 2027 to Jan 17, 2027",
       "note": "For March graduates and those who have already graduated or hold a license. Look for job 184600 during the window.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#renown-health-2027-01-08"
+    },
+    {
+      "employer": "Arrowhead Regional Medical Center",
+      "employer_slug": "arrowhead-regional-medical-center",
+      "state_code": "CA",
+      "place": "Colton, CA",
+      "opens": "2027-01-08",
+      "closes": "2027-01-22",
+      "start_cohort": "April 2027",
+      "application_window": "Apply Jan 8, 2027 to Jan 22, 2027",
+      "note": "It can stop sooner once it has enough applications. Take the NCLEX by January 31 and send proof by that day.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#arrowhead-regional-medical-center-2027-01-08"
     },
     {
       "employer": "Providence",
@@ -1925,9 +1949,9 @@
       "opens": "2027-01-11",
       "closes": "",
       "start_cohort": "July 16, 2027",
-      "application_window": "Applications open Jan 11, 2027",
+      "application_window": "Applications open Jan 11, 2027, no deadline given",
       "note": "For graduates with less than 12 months of RN experience. Providence gives no last day to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#providence-anchorage-2027-01-11"
     },
     {
       "employer": "UCSF Health",
@@ -1939,7 +1963,7 @@
       "start_cohort": "April 12, 2027",
       "application_window": "Apply Jan 11, 2027 to Jan 18, 2027",
       "note": "One posting covers every department with a place. Interviews are in February and offers come by March 12.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#ucsf-health-2027-01-11"
     },
     {
       "employer": "Kaiser Permanente",
@@ -1949,9 +1973,9 @@
       "opens": "2027-01-11",
       "closes": "2027-01-20",
       "start_cohort": "March 15, 2027",
-      "application_window": "Apply Jan 11, 2027 to Jan 20, 2027",
-      "note": "Clinic jobs, for nurses with less than 12 months of RN experience. RN license needed by March 5. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jan 11, 2027 to Jan 20, 2027 at 8:59 pm PT",
+      "note": "Clinic jobs, for nurses with less than 12 months of RN experience. RN license needed by March 5.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-georgia-2027-01-11"
     },
     {
       "employer": "Vanderbilt University Medical Center",
@@ -1963,7 +1987,7 @@
       "start_cohort": "July 19 or July 26, 2027",
       "application_window": "Apply Jan 13, 2027 to Feb 15, 2027",
       "note": "For ADN, BSN and higher degrees. Places still open after this day are filled later. Current staff can apply a week earlier.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#vanderbilt-university-medical-center-2027-01-13"
     },
     {
       "employer": "Children's National Hospital",
@@ -1975,7 +1999,7 @@
       "start_cohort": "summer 2027",
       "application_window": "Apply Jan 16, 2027 to Jan 24, 2027",
       "note": "For graduates with less than a year of clinical experience. Attach a cover letter, résumé, transcript and two reference letters, one from clinical faculty.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#childrens-national-hospital-2027-01-16"
     },
     {
       "employer": "Children's Health",
@@ -1985,9 +2009,9 @@
       "opens": "2027-01-18",
       "closes": "2027-01-27",
       "start_cohort": "July 2027",
-      "application_window": "Apply Jan 18, 2027 to Jan 27, 2027",
-      "note": "For new BSN graduates with less than a year of experience. The program lists an 8 a.m. opening and a 5 p.m. cutoff.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jan 18, 2027 at 8 am CT to Jan 27, 2027 at 5 pm CT",
+      "note": "For new BSN graduates with less than a year of experience.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#childrens-health-dallas-2027-01-18"
     },
     {
       "employer": "Cook Children's",
@@ -1997,21 +2021,9 @@
       "opens": "2027-01-19",
       "closes": "2027-02-02",
       "start_cohort": "July 12, 2027",
-      "application_window": "Apply Jan 19, 2027 to Feb 2, 2027",
-      "note": "For BSN and entry-level MSN graduates of December 2026 to May 2027. Pick one track. Closes at 5 p.m.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
-    },
-    {
-      "employer": "Loma Linda University Children's Hospital",
-      "employer_slug": "loma-linda-university-health",
-      "state_code": "CA",
-      "place": "Loma Linda, CA",
-      "opens": "2027-01-25",
-      "closes": "2027-01-28",
-      "start_cohort": "June 7, 2027",
-      "application_window": "Apply Jan 25, 2027 to Jan 28, 2027",
-      "note": "Opens at 8 a.m. and closes one minute after midnight on January 29, so the 28th is the last full day. California RN license needed by May 17.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jan 19, 2027 to Feb 2, 2027 at 5 pm CT",
+      "note": "For BSN and entry-level MSN graduates of December 2026 to May 2027. Pick one track.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#cook-childrens-2027-01-19"
     },
     {
       "employer": "Houston Methodist",
@@ -2021,9 +2033,21 @@
       "opens": "2027-01-25",
       "closes": "2027-01-29",
       "start_cohort": "June or July 2027",
-      "application_window": "Apply Jan 25, 2027 to Jan 29, 2027",
-      "note": "For BSN and entry-level MSN graduates (ADN at Baytown). Opens after 8:30 a.m. and closes at 4:30 p.m. You can apply to each job once and cannot edit it after sending.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jan 25, 2027 after 8:30 am CT to Jan 29, 2027 at 4:30 pm CT",
+      "note": "For BSN and entry-level MSN graduates (ADN at Baytown). You can apply to each job once and cannot edit it after sending.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#houston-methodist-2027-01-25"
+    },
+    {
+      "employer": "Loma Linda University Children's Hospital",
+      "employer_slug": "loma-linda-university-health",
+      "state_code": "CA",
+      "place": "Loma Linda, CA",
+      "opens": "2027-01-25",
+      "closes": "2027-01-29",
+      "start_cohort": "June 7, 2027",
+      "application_window": "Apply Jan 25, 2027 at 8 am PT to Jan 29, 2027 at 12:01 am PT",
+      "note": "January 28 is the last full day to apply. California RN license needed by May 17.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#loma-linda-university-health-childrens-2027-01-25"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2033,9 +2057,9 @@
       "opens": "2027-01-25",
       "closes": "2027-02-01",
       "start_cohort": "March 22, 2027",
-      "application_window": "Apply Jan 25, 2027 to Feb 1, 2027",
-      "note": "Clinic jobs, for graduates of the last two years. RN license needed by March 12. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jan 25, 2027 to Feb 1, 2027 at 8:59 pm PT",
+      "note": "Clinic jobs, for graduates of the last two years. RN license needed by March 12.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-mid-atlantic-2027-01-25"
     },
     {
       "employer": "UT Southwestern Medical Center",
@@ -2047,7 +2071,7 @@
       "start_cohort": "July 12, 2027",
       "application_window": "Apply Jan 25, 2027 to Feb 5, 2027",
       "note": "Choose the Nurse Residency Program for new graduates. The RN fellowship has a separate application period.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#ut-southwestern-medical-center-2027-01-25"
     },
     {
       "employer": "Seattle Children's",
@@ -2057,9 +2081,9 @@
       "opens": "2027-01-28",
       "closes": "2027-01-28",
       "start_cohort": "April 26, 2027",
-      "application_window": "Apply on Jan 28, 2027, that day only",
-      "note": "Open from 2 a.m. to 11:59 p.m. Pacific time. You can apply before graduation: NCLEX by April 7, Washington or multistate RN license by April 21.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply on Jan 28, 2027 only, closes at 11:59 pm PT",
+      "note": "Postings are available by 2 am PT. You can apply before graduation. Pass the NCLEX by April 7, Washington or multistate RN license by April 21.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#seattle-childrens-2027-01-28"
     },
     {
       "employer": "CommonSpirit Health",
@@ -2069,9 +2093,9 @@
       "opens": "2027-02-01",
       "closes": "",
       "start_cohort": "July 19, 2027",
-      "application_window": "Applications open Feb 1, 2027",
+      "application_window": "Applications open Feb 1, 2027, no deadline given",
       "note": "Applications are read as they come in.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-texas-2027-02-01"
     },
     {
       "employer": "St. Louis Children's Hospital",
@@ -2081,9 +2105,9 @@
       "opens": "2027-02-01",
       "closes": "",
       "start_cohort": "",
-      "application_window": "Applications open Feb 1, 2027",
+      "application_window": "Applications open Feb 1, 2027, no deadline given",
       "note": "For summer 2027 graduates. January to May graduates can apply already, and its interviews for them have begun.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#bjc-healthcare-2027-02-01"
     },
     {
       "employer": "Memorial Hermann",
@@ -2095,7 +2119,7 @@
       "start_cohort": "July 2027",
       "application_window": "Apply Feb 1, 2027 to Feb 5, 2027",
       "note": "For May graduates. One application covers every location and specialty. Have your résumé, transcripts and letters of recommendation ready.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#memorial-hermann-2027-02-01"
     },
     {
       "employer": "United Regional Health Care System",
@@ -2107,7 +2131,7 @@
       "start_cohort": "June 2027",
       "application_window": "Apply Feb 1, 2027 to Feb 12, 2027",
       "note": "Apply to the posting called Nurse Resident. A phone screen follows, then a hiring event on March 6. For ADN and BSN graduates with less than a year of experience.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#united-regional-wichita-falls-2027-02-01"
     },
     {
       "employer": "Baylor Scott & White Health",
@@ -2119,7 +2143,7 @@
       "start_cohort": "June 28, 2027",
       "application_window": "Apply Feb 1, 2027 to Feb 21, 2027",
       "note": "It asks you to apply to the location you want most. Current team members can apply from January 11.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#baylor-scott-and-white-health-2027-02-01"
     },
     {
       "employer": "Driscoll Children's Hospital",
@@ -2131,7 +2155,7 @@
       "start_cohort": "July 2027",
       "application_window": "Apply Feb 1, 2027 to Feb 28, 2027",
       "note": "Asks for a cover letter on why pediatrics, a resume and a transcript. The same days every year.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#driscoll-childrens-hospital-corpus-christi-2027-02-01"
     },
     {
       "employer": "VA San Diego",
@@ -2141,9 +2165,9 @@
       "opens": "2027-02-01",
       "closes": "2027-03-01",
       "start_cohort": "mid-September 2027",
-      "application_window": "Apply Feb 1, 2027 to Mar 1, 2027",
-      "note": "About four places, closing at 4 p.m., the same days every year. For US citizens with a GPA of 3.0 and no RN job before.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Feb 1, 2027 to Mar 1, 2027 at 4 pm PT",
+      "note": "About four places, the same days every year. For US citizens with a GPA of 3.0 and no RN job before.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-san-diego-2027-02-01"
     },
     {
       "employer": "Munson Healthcare",
@@ -2155,7 +2179,7 @@
       "start_cohort": "July 2027",
       "application_window": "Apply Feb 1, 2027 to Mar 31, 2027",
       "note": "For its critical care residency. The first interview is by phone.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#munson-healthcare-2027-02-01"
     },
     {
       "employer": "VA Portland",
@@ -2167,7 +2191,7 @@
       "start_cohort": "mid-September 2027",
       "application_window": "Apply Feb 1, 2027 to Apr 1, 2027",
       "note": "The same days every year. For US citizens with a BSN or entry-level MSN and no RN job before this one.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-portland-2027-02-01"
     },
     {
       "employer": "Northwell Health",
@@ -2179,7 +2203,7 @@
       "start_cohort": "April 19, 2027",
       "application_window": "Apply Feb 3, 2027 to Feb 5, 2027",
       "note": "For new graduates and experienced RNs. Which units take part (emergency, critical care, pediatrics, operating room, oncology) differs per round. Three days to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#northwell-health-2027-02-03"
     },
     {
       "employer": "Scripps Health",
@@ -2189,9 +2213,9 @@
       "opens": "2027-02-07",
       "closes": "2027-02-09",
       "start_cohort": "June 1, 2027",
-      "application_window": "Apply Feb 7, 2027 to Feb 9, 2027",
-      "note": "Opens at noon and closes at 11:59 p.m. two days later. Current Scripps employees have a week.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Feb 7, 2027 at 12 pm PT to Feb 9, 2027 at 11:59 pm PT",
+      "note": "Current Scripps employees have a week.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#scripps-health-2027-02-07"
     },
     {
       "employer": "Bozeman Health",
@@ -2203,7 +2227,7 @@
       "start_cohort": "June to August 2027",
       "application_window": "Apply Feb 8, 2027 to Feb 19, 2027",
       "note": "For inpatient units. Interviews are on March 1 to 3 and offers come by mid-March. Montana RN license, less than six months of experience.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#bozeman-health-2027-02-08"
     },
     {
       "employer": "Texas Health Resources",
@@ -2213,9 +2237,9 @@
       "opens": "2027-02-11",
       "closes": "",
       "start_cohort": "July 12, 2027",
-      "application_window": "Applications open Feb 11, 2027",
+      "application_window": "Applications open Feb 11, 2027, no deadline given",
       "note": "The day its graduate nurse positions are posted. It gives no last day to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#texas-health-resources-2027-02-11"
     },
     {
       "employer": "Cottage Health",
@@ -2227,7 +2251,7 @@
       "start_cohort": "May 17, 2027",
       "application_window": "Apply Feb 11, 2027 to Feb 21, 2027",
       "note": "A California RN license can be pending when you apply, and must be active by the start. Interim permits do not count. Information session on January 27.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#cottage-health-2027-02-11"
     },
     {
       "employer": "AdventHealth",
@@ -2239,7 +2263,7 @@
       "start_cohort": "April to June 2027",
       "application_window": "Apply Feb 15, 2027 to Feb 21, 2027",
       "note": "One week to apply, for its hospitals in and around Orlando, AdventHealth for Children and AdventHealth for Women included.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-orlando-2027-02-15"
     },
     {
       "employer": "Loma Linda University Medical Center",
@@ -2249,21 +2273,21 @@
       "opens": "2027-02-15",
       "closes": "2027-02-21",
       "start_cohort": "June 7, 2027",
-      "application_window": "Apply Feb 15, 2027 to Feb 21, 2027",
-      "note": "For its adult hospitals. Opens at 8 a.m. California RN license needed by May 21.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Feb 15, 2027 at 8 am PT to Feb 21, 2027 at 11:59 pm PT",
+      "note": "For its adult hospitals. California RN license needed by May 21.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#loma-linda-university-health-adult-2027-02-15"
     },
     {
       "employer": "Lurie Children's Hospital",
-      "employer_slug": "lurie-childrens-hospital",
+      "employer_slug": "lurie-childrens",
       "state_code": "IL",
       "place": "Chicago, IL",
       "opens": "2027-02-15",
       "closes": "2027-02-22",
       "start_cohort": "August 23 or October 18, 2027",
-      "application_window": "Apply Feb 15, 2027 to Feb 22, 2027",
-      "note": "Closes at 9 a.m. on the last day. Graduate by May 23 for August, by July 18 for October. ADN graduates commit to a BSN within two years.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Feb 15, 2027 to Feb 22, 2027 at 9 am CT",
+      "note": "Graduate by May 23 for August, by July 18 for October. ADN graduates commit to a BSN within two years.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#lurie-childrens-2027-02-15"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2275,7 +2299,7 @@
       "start_cohort": "May 10, 2027",
       "application_window": "Apply Feb 15, 2027 to Feb 24, 2027",
       "note": "Hospital jobs at Sunnyside and Westside, for nurses with less than 6 months of paid RN work. Oregon RN license needed by May 3.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-northwest-2027-02-15"
     },
     {
       "employer": "Children's Hospital Colorado",
@@ -2287,7 +2311,7 @@
       "start_cohort": "August 16, 2027",
       "application_window": "Apply Feb 15, 2027 to Mar 5, 2027",
       "note": "This intake includes both the Denver metro area and Colorado Springs.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#childrens-hospital-colorado-2027-02-15"
     },
     {
       "employer": "Children's Minnesota",
@@ -2299,7 +2323,7 @@
       "start_cohort": "July 19, 2027",
       "application_window": "Apply Feb 23, 2027 to Mar 9, 2027",
       "note": "You can apply before you graduate and for a year after. A Minnesota RN license is needed by the start.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#childrens-minnesota-2027-02-23"
     },
     {
       "employer": "Advocate Health Care",
@@ -2309,9 +2333,9 @@
       "opens": "2027-03-01",
       "closes": "",
       "start_cohort": "",
-      "application_window": "Applications open Mar 1, 2027",
+      "application_window": "Applications open Mar 1, 2027, no deadline given",
       "note": "The page gives no last day to apply. Current employees can apply from February 15.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#advocate-health-illinois-2027-03-01"
     },
     {
       "employer": "Aurora Health Care",
@@ -2321,9 +2345,9 @@
       "opens": "2027-03-01",
       "closes": "",
       "start_cohort": "",
-      "application_window": "Applications open Mar 1, 2027",
+      "application_window": "Applications open Mar 1, 2027, no deadline given",
       "note": "The page gives no last day to apply. Current employees can apply from February 15.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#advocate-health-wisconsin-2027-03-01"
     },
     {
       "employer": "CommonSpirit Health",
@@ -2333,9 +2357,9 @@
       "opens": "2027-03-01",
       "closes": "",
       "start_cohort": "August 2027",
-      "application_window": "Applications open Mar 1, 2027",
+      "application_window": "Applications open Mar 1, 2027, no deadline given",
       "note": "At its Dignity Health hospitals there, and at Mercy Medical Center Merced.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-california-south-2027-03-01"
     },
     {
       "employer": "CommonSpirit Health",
@@ -2345,9 +2369,9 @@
       "opens": "2027-03-01",
       "closes": "",
       "start_cohort": "July 19, 2027",
-      "application_window": "Applications open Mar 1, 2027",
+      "application_window": "Applications open Mar 1, 2027, no deadline given",
       "note": "One program for its hospitals in the three states.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-mountain-2027-03-01"
     },
     {
       "employer": "Johns Hopkins All Children's Hospital",
@@ -2357,9 +2381,9 @@
       "opens": "2027-03-01",
       "closes": "",
       "start_cohort": "July 26, 2027",
-      "application_window": "Applications open Mar 1, 2027",
+      "application_window": "Applications open Mar 1, 2027, no deadline given",
       "note": "Interviews are on April 6, 7 and 9. A Florida RN license is needed a week before the start.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#johns-hopkins-medicine-all-childrens-2027-03-01"
     },
     {
       "employer": "Driscoll Children's Hospital",
@@ -2371,7 +2395,7 @@
       "start_cohort": "July 2027",
       "application_window": "Apply Mar 1, 2027 to Mar 31, 2027",
       "note": "Asks for a cover letter on why pediatrics, a resume and a transcript. The same days every year.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#driscoll-childrens-hospital-rio-grande-valley-2027-03-01"
     },
     {
       "employer": "VA Oklahoma City",
@@ -2383,7 +2407,7 @@
       "start_cohort": "mid-September 2027",
       "application_window": "Apply Mar 1, 2027 to Apr 15, 2027",
       "note": "The same days every year; late or incomplete packets are not read. For US citizens with a GPA of 3.0.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-oklahoma-city-2027-03-01"
     },
     {
       "employer": "AdventHealth",
@@ -2395,7 +2419,7 @@
       "start_cohort": "July to September 2027",
       "application_window": "Apply Mar 1, 2027 to Aug 6, 2027",
       "note": "For Daytona Beach, DeLand, New Smyrna Beach, Palm Coast, Fish Memorial and Waterman.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-daytona-2027-03-01"
     },
     {
       "employer": "Adventist HealthCare",
@@ -2405,9 +2429,9 @@
       "opens": "2027-03-05",
       "closes": "",
       "start_cohort": "summer 2027",
-      "application_window": "Applications open Mar 5, 2027",
+      "application_window": "Applications open Mar 5, 2027, no deadline given",
       "note": "Opens on the first Friday in March and stays open for two weeks. Asks for a resume, a cover letter and transcripts.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventist-healthcare-2027-03-05"
     },
     {
       "employer": "Stanford Medicine Children's Health",
@@ -2419,7 +2443,7 @@
       "start_cohort": "August 16, 2027",
       "application_window": "Apply Mar 10, 2027 to Mar 17, 2027",
       "note": "For BSN and entry-level master's graduates with a GPA of 3.5 or higher and no paid RN work yet. California RN license needed by August 10.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#stanford-medicine-childrens-health-2027-03-10"
     },
     {
       "employer": "Providence",
@@ -2429,9 +2453,9 @@
       "opens": "2027-03-22",
       "closes": "",
       "start_cohort": "July 26, 2027",
-      "application_window": "Applications open Mar 22, 2027",
+      "application_window": "Applications open Mar 22, 2027, no deadline given",
       "note": "For Centralia, Everett, Olympia and Seattle. For graduates with less than 12 months of RN experience. Providence gives no last day to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#providence-western-washington-2027-03-22"
     },
     {
       "employer": "AdventHealth",
@@ -2443,7 +2467,7 @@
       "start_cohort": "July to September 2027",
       "application_window": "Apply Mar 22, 2027 to Aug 6, 2027",
       "note": "Apply by June 11 to start in July, July 9 for August, August 6 for September.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-ocala-2027-03-22"
     },
     {
       "employer": "Renown Health",
@@ -2455,7 +2479,7 @@
       "start_cohort": "July 19 or September 13, 2027",
       "application_window": "Apply Mar 26, 2027 to Apr 4, 2027",
       "note": "The program lists May and June graduates for this round. Search for job 184600 during the window.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#renown-health-2027-03-26"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2467,7 +2491,7 @@
       "start_cohort": "June to August 2027",
       "application_window": "Apply Mar 29, 2027 to Apr 9, 2027",
       "note": "Urgent care, operating room and clinic jobs, for nurses with less than 6 months of paid RN work.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-washington-2027-03-29"
     },
     {
       "employer": "VA Greater Los Angeles",
@@ -2477,9 +2501,9 @@
       "opens": "2027-04-01",
       "closes": "2027-04-07",
       "start_cohort": "September 20, 2027",
-      "application_window": "Apply Apr 1, 2027 to Apr 7, 2027",
-      "note": "Opens at 10 a.m. and closes on this day or once 120 people have applied. For US citizens.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Apr 1, 2027 at 10 am PT to Apr 7, 2027 at 11:59 pm PT",
+      "note": "Closes earlier if 120 people apply. For US citizens.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-greater-los-angeles-2027-04-01"
     },
     {
       "employer": "Inova",
@@ -2491,7 +2515,7 @@
       "start_cohort": "",
       "application_window": "Apply Apr 1, 2027 to Jul 31, 2027",
       "note": "For August graduates. Inova takes applications by the month you graduate, on the same days every year.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#inova-2027-04-01"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2501,9 +2525,9 @@
       "opens": "2027-04-09",
       "closes": "2027-04-11",
       "start_cohort": "July 19, 2027",
-      "application_window": "Apply Apr 9, 2027 to Apr 11, 2027",
-      "note": "For nurses with less than 6 months of paid RN work. RN license needed by June 28. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Apr 9, 2027 to Apr 11, 2027 at 8:59 pm PT",
+      "note": "For nurses with less than 6 months of paid RN work. RN license needed by June 28.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-southern-california-2027-04-09"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2513,9 +2537,9 @@
       "opens": "2027-04-09",
       "closes": "2027-04-11",
       "start_cohort": "July 19, 2027",
-      "application_window": "Apply Apr 9, 2027 to Apr 11, 2027",
-      "note": "At Moanalua Medical Center, for nurses with less than 6 months of paid RN work. RN license needed by June 28. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Apr 9, 2027 to Apr 11, 2027 at 8:59 pm PT",
+      "note": "At Moanalua Medical Center, for nurses with less than 6 months of paid RN work. RN license needed by June 28.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-hawaii-2027-04-09"
     },
     {
       "employer": "AdventHealth",
@@ -2527,7 +2551,7 @@
       "start_cohort": "July 26, August 23 or September 20, 2027",
       "application_window": "Apply Apr 15, 2027 to Jul 15, 2027",
       "note": "For Tampa, Wesley Chapel, North Pinellas, Riverview, Zephyrhills, Dade City, Sebring, Lake Wales and Port Charlotte, among others.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-west-florida-2027-04-15"
     },
     {
       "employer": "Scripps Health",
@@ -2537,9 +2561,9 @@
       "opens": "2027-04-18",
       "closes": "2027-04-20",
       "start_cohort": "August 9, 2027",
-      "application_window": "Apply Apr 18, 2027 to Apr 20, 2027",
-      "note": "Opens at noon and closes at 11:59 p.m. two days later. Current Scripps employees have a week.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Apr 18, 2027 at 12 pm PT to Apr 20, 2027 at 11:59 pm PT",
+      "note": "Current Scripps employees have a week.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#scripps-health-2027-04-18"
     },
     {
       "employer": "Seattle Children's",
@@ -2549,9 +2573,9 @@
       "opens": "2027-04-22",
       "closes": "2027-04-22",
       "start_cohort": "August 2, 2027",
-      "application_window": "Apply on Apr 22, 2027, that day only",
-      "note": "Open from 2 a.m. to 11:59 p.m. Pacific time. You can apply before graduation: NCLEX by July 14, Washington or multistate RN license by July 28.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply on Apr 22, 2027 only, closes at 11:59 pm PT",
+      "note": "Postings are available by 2 am PT. You can apply before graduation. Pass the NCLEX by July 14, Washington or multistate RN license by July 28.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#seattle-childrens-2027-04-22"
     },
     {
       "employer": "Cottage Health",
@@ -2563,7 +2587,7 @@
       "start_cohort": "July 26, 2027",
       "application_window": "Apply Apr 22, 2027 to May 2, 2027",
       "note": "A California RN license can be pending when you apply, and must be active by the start. Interim permits do not count. Information session on April 2.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#cottage-health-2027-04-22"
     },
     {
       "employer": "CommonSpirit Health",
@@ -2575,7 +2599,7 @@
       "start_cohort": "summer 2027",
       "application_window": "Apply Apr 26, 2027 to Apr 29, 2027",
       "note": "Four days to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-arizona-2027-04-26"
     },
     {
       "employer": "Stanford Health Care",
@@ -2587,7 +2611,7 @@
       "start_cohort": "September 27, 2027",
       "application_window": "Apply Apr 26, 2027 to May 2, 2027",
       "note": "ADN, BSN and master's graduates of the last 18 months. California RN license needed by July 30.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#stanford-health-care-2027-04-26"
     },
     {
       "employer": "CommonSpirit Health",
@@ -2597,9 +2621,9 @@
       "opens": "2027-04-30",
       "closes": "",
       "start_cohort": "October 25, 2027",
-      "application_window": "Applications open Apr 30, 2027",
+      "application_window": "Applications open Apr 30, 2027, no deadline given",
       "note": "Applications are read as they come in.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-texas-2027-04-30"
     },
     {
       "employer": "Driscoll Children's Hospital",
@@ -2611,7 +2635,7 @@
       "start_cohort": "October 2027",
       "application_window": "Apply May 1, 2027 to May 31, 2027",
       "note": "Asks for a cover letter on why pediatrics, a resume and a transcript. The same days every year.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#driscoll-childrens-hospital-corpus-christi-2027-05-01"
     },
     {
       "employer": "Nicklaus Children's Hospital",
@@ -2623,7 +2647,7 @@
       "start_cohort": "July 12, 2027",
       "application_window": "Apply May 2, 2027 to May 9, 2027",
       "note": "Applications can be sent on these days only.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#nicklaus-childrens-hospital-2027-05-02"
     },
     {
       "employer": "AdventHealth",
@@ -2635,7 +2659,7 @@
       "start_cohort": "July to September 2027",
       "application_window": "Apply May 10, 2027 to May 16, 2027",
       "note": "One week to apply, for its hospitals in and around Orlando, AdventHealth for Children and AdventHealth for Women included.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-orlando-2027-05-10"
     },
     {
       "employer": "Vanderbilt University Medical Center",
@@ -2647,7 +2671,7 @@
       "start_cohort": "November 1, 2027",
       "application_window": "Apply May 11, 2027 to Jun 7, 2027",
       "note": "For ADN, BSN and higher degrees. Places still open after this day are filled later. Current staff can apply a week earlier.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#vanderbilt-university-medical-center-2027-05-11"
     },
     {
       "employer": "Northwell Health",
@@ -2659,7 +2683,7 @@
       "start_cohort": "August 2, 2027",
       "application_window": "Apply May 19, 2027 to May 21, 2027",
       "note": "For new graduates and experienced RNs. Which units take part (emergency, critical care, pediatrics, operating room, oncology) differs per round. Three days to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#northwell-health-2027-05-19"
     },
     {
       "employer": "Texas Health Resources",
@@ -2669,9 +2693,9 @@
       "opens": "2027-05-20",
       "closes": "",
       "start_cohort": "October 18, 2027",
-      "application_window": "Applications open May 20, 2027",
+      "application_window": "Applications open May 20, 2027, no deadline given",
       "note": "The day its graduate nurse positions are posted. It gives no last day to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#texas-health-resources-2027-05-20"
     },
     {
       "employer": "Providence",
@@ -2681,9 +2705,9 @@
       "opens": "2027-05-24",
       "closes": "",
       "start_cohort": "November 1, 2027",
-      "application_window": "Applications open May 24, 2027",
+      "application_window": "Applications open May 24, 2027, no deadline given",
       "note": "For graduates with less than 12 months of RN experience. Providence gives no last day to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#providence-anchorage-2027-05-24"
     },
     {
       "employer": "Loma Linda University Children's Hospital",
@@ -2691,11 +2715,11 @@
       "state_code": "CA",
       "place": "Loma Linda, CA",
       "opens": "2027-05-24",
-      "closes": "2027-05-27",
+      "closes": "2027-05-28",
       "start_cohort": "October 4, 2027",
-      "application_window": "Apply May 24, 2027 to May 27, 2027",
-      "note": "Opens at 8 a.m. and closes one minute after midnight on May 28, so the 27th is the last full day. California RN license needed by September 13.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply May 24, 2027 at 8 am PT to May 28, 2027 at 12:01 am PT",
+      "note": "May 27 is the last full day to apply. California RN license needed by September 13.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#loma-linda-university-health-childrens-2027-05-24"
     },
     {
       "employer": "Loma Linda University Medical Center",
@@ -2705,9 +2729,9 @@
       "opens": "2027-05-24",
       "closes": "2027-05-30",
       "start_cohort": "September 13, 2027",
-      "application_window": "Apply May 24, 2027 to May 30, 2027",
-      "note": "For its adult hospitals. Opens at 8 a.m. California RN license needed by August 27.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply May 24, 2027 at 8 am PT to May 30, 2027 at 11:59 pm PT",
+      "note": "For its adult hospitals. California RN license needed by August 27.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#loma-linda-university-health-adult-2027-05-24"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2717,9 +2741,9 @@
       "opens": "2027-05-24",
       "closes": "2027-06-02",
       "start_cohort": "August 2, 2027",
-      "application_window": "Apply May 24, 2027 to Jun 2, 2027",
-      "note": "Clinic jobs, for nurses with less than 12 months of RN experience. RN license needed by July 23. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply May 24, 2027 to Jun 2, 2027 at 8:59 pm PT",
+      "note": "Clinic jobs, for nurses with less than 12 months of RN experience. RN license needed by July 23.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-georgia-2027-05-24"
     },
     {
       "employer": "Johns Hopkins All Children's Hospital",
@@ -2729,9 +2753,9 @@
       "opens": "2027-06-07",
       "closes": "",
       "start_cohort": "November 1, 2027",
-      "application_window": "Applications open Jun 7, 2027",
+      "application_window": "Applications open Jun 7, 2027, no deadline given",
       "note": "Interviews are on July 13, 14 and 16. A Florida RN license is needed a week before the start.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#johns-hopkins-medicine-all-childrens-2027-06-07"
     },
     {
       "employer": "Providence",
@@ -2741,9 +2765,9 @@
       "opens": "2027-06-14",
       "closes": "",
       "start_cohort": "August 23, 2027",
-      "application_window": "Applications open Jun 14, 2027",
+      "application_window": "Applications open Jun 14, 2027, no deadline given",
       "note": "For graduates with less than 12 months of RN experience. Providence gives no last day to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#providence-california-2027-06-14"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2753,9 +2777,9 @@
       "opens": "2027-06-14",
       "closes": "2027-06-21",
       "start_cohort": "August 9, 2027",
-      "application_window": "Apply Jun 14, 2027 to Jun 21, 2027",
-      "note": "Clinic jobs, for graduates of the last two years. RN license needed by July 30. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jun 14, 2027 to Jun 21, 2027 at 8:59 pm PT",
+      "note": "Clinic jobs, for graduates of the last two years. RN license needed by July 30.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-mid-atlantic-2027-06-14"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2767,7 +2791,7 @@
       "start_cohort": "August 30, 2027",
       "application_window": "Apply Jun 14, 2027 to Jun 23, 2027",
       "note": "Hospital jobs at Sunnyside and Westside, for nurses with less than 6 months of paid RN work. Oregon RN license needed by August 23.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-northwest-2027-06-14"
     },
     {
       "employer": "Scripps Health",
@@ -2777,9 +2801,9 @@
       "opens": "2027-06-20",
       "closes": "2027-06-22",
       "start_cohort": "October 18, 2027",
-      "application_window": "Apply Jun 20, 2027 to Jun 22, 2027",
-      "note": "Opens at noon and closes at 11:59 p.m. two days later. Current Scripps employees have a week.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jun 20, 2027 at 12 pm PT to Jun 22, 2027 at 11:59 pm PT",
+      "note": "Current Scripps employees have a week.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#scripps-health-2027-06-20"
     },
     {
       "employer": "AdventHealth",
@@ -2791,7 +2815,7 @@
       "start_cohort": "October to December 2027",
       "application_window": "Apply Jun 21, 2027 to Nov 2, 2027",
       "note": "Apply by September 3 to start in October, October 15 for November, November 2 for December.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-ocala-2027-06-21"
     },
     {
       "employer": "Providence",
@@ -2801,9 +2825,9 @@
       "opens": "2027-06-28",
       "closes": "",
       "start_cohort": "November 1, 2027",
-      "application_window": "Applications open Jun 28, 2027",
+      "application_window": "Applications open Jun 28, 2027, no deadline given",
       "note": "For Centralia, Everett, Olympia and Seattle. For graduates with less than 12 months of RN experience. Providence gives no last day to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#providence-western-washington-2027-06-28"
     },
     {
       "employer": "Children's Hospital Colorado",
@@ -2815,7 +2839,7 @@
       "start_cohort": "November 8, 2027",
       "application_window": "Apply Jun 28, 2027 to Jul 16, 2027",
       "note": "The November intake covers the Denver metro area only.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#childrens-hospital-colorado-2027-06-28"
     },
     {
       "employer": "Saint Alphonsus Health System",
@@ -2825,9 +2849,9 @@
       "opens": "2027-07-01",
       "closes": "",
       "start_cohort": "",
-      "application_window": "Applications open Jul 1, 2027",
+      "application_window": "Applications open Jul 1, 2027, no deadline given",
       "note": "For fall and winter graduates. Emergency, critical care and operating room places take applications until July 15 only.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#saint-alphonsus-2027-07-01"
     },
     {
       "employer": "Adventist HealthCare",
@@ -2837,9 +2861,9 @@
       "opens": "2027-07-02",
       "closes": "",
       "start_cohort": "winter 2027",
-      "application_window": "Applications open Jul 2, 2027",
+      "application_window": "Applications open Jul 2, 2027, no deadline given",
       "note": "Opens on the first Friday in July and stays open for two weeks. Asks for a resume, a cover letter and transcripts.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventist-healthcare-2027-07-02"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2849,9 +2873,9 @@
       "opens": "2027-07-13",
       "closes": "2027-07-15",
       "start_cohort": "October 25, 2027",
-      "application_window": "Apply Jul 13, 2027 to Jul 15, 2027",
-      "note": "For nurses with less than 6 months of paid RN work. RN license needed by October 4. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jul 13, 2027 to Jul 15, 2027 at 8:59 pm PT",
+      "note": "For nurses with less than 6 months of paid RN work. RN license needed by October 4.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-southern-california-2027-07-13"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2861,9 +2885,9 @@
       "opens": "2027-07-13",
       "closes": "2027-07-15",
       "start_cohort": "October 25, 2027",
-      "application_window": "Apply Jul 13, 2027 to Jul 15, 2027",
-      "note": "At Moanalua Medical Center, for nurses with less than 6 months of paid RN work. RN license needed by October 4. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Jul 13, 2027 to Jul 15, 2027 at 8:59 pm PT",
+      "note": "At Moanalua Medical Center, for nurses with less than 6 months of paid RN work. RN license needed by October 4.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-hawaii-2027-07-13"
     },
     {
       "employer": "Cottage Health",
@@ -2875,7 +2899,7 @@
       "start_cohort": "October 18, 2027",
       "application_window": "Apply Jul 15, 2027 to Jul 25, 2027",
       "note": "A California RN license can be pending when you apply, and must be active by the start. Interim permits do not count. Information session on June 24.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#cottage-health-2027-07-15"
     },
     {
       "employer": "AdventHealth",
@@ -2887,7 +2911,7 @@
       "start_cohort": "October 18, November 29 or December 27, 2027",
       "application_window": "Apply Jul 15, 2027 to Oct 15, 2027",
       "note": "For Tampa, Wesley Chapel, North Pinellas, Riverview, Zephyrhills, Dade City, Sebring, Lake Wales and Port Charlotte, among others.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-west-florida-2027-07-15"
     },
     {
       "employer": "Seattle Children's",
@@ -2897,9 +2921,9 @@
       "opens": "2027-07-22",
       "closes": "2027-07-22",
       "start_cohort": "October 25, 2027",
-      "application_window": "Apply on Jul 22, 2027, that day only",
-      "note": "Open from 2 a.m. to 11:59 p.m. Pacific time. You can apply before graduation: NCLEX by October 6, Washington or multistate RN license by October 20.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply on Jul 22, 2027 only, closes at 11:59 pm PT",
+      "note": "Postings are available by 2 am PT. You can apply before graduation. Pass the NCLEX by October 6, Washington or multistate RN license by October 20.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#seattle-childrens-2027-07-22"
     },
     {
       "employer": "Renown Health",
@@ -2911,7 +2935,7 @@
       "start_cohort": "November 8, 2027 or January 2028",
       "application_window": "Apply Jul 23, 2027 to Aug 1, 2027",
       "note": "The program lists September and October graduates for this round. Search for job 184600 during the window.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#renown-health-2027-07-23"
     },
     {
       "employer": "AdventHealth",
@@ -2923,7 +2947,7 @@
       "start_cohort": "November 2027",
       "application_window": "Apply Jul 26, 2027 to Oct 15, 2027",
       "note": "For Daytona Beach, DeLand, New Smyrna Beach, Palm Coast, Fish Memorial and Waterman.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-daytona-2027-07-26"
     },
     {
       "employer": "Children's Minnesota",
@@ -2935,7 +2959,7 @@
       "start_cohort": "October 25, 2027",
       "application_window": "Apply Jul 27, 2027 to Aug 10, 2027",
       "note": "You can apply before you graduate and for a year after. A Minnesota RN license is needed by the start.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#childrens-minnesota-2027-07-27"
     },
     {
       "employer": "St. Jude Children's Research Hospital",
@@ -2947,7 +2971,7 @@
       "start_cohort": "late January 2028",
       "application_window": "Apply Aug 1, 2027 to Sep 1, 2027",
       "note": "For December 2027 BSN graduates. Gather your transcripts and references during the summer.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#st-jude-childrens-research-hospital-2027-08-01"
     },
     {
       "employer": "Kaiser Permanente",
@@ -2959,7 +2983,7 @@
       "start_cohort": "October to December 2027",
       "application_window": "Apply Aug 2, 2027 to Aug 13, 2027",
       "note": "Urgent care, operating room and clinic jobs, for nurses with less than 6 months of paid RN work.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-washington-2027-08-02"
     },
     {
       "employer": "CommonSpirit Health",
@@ -2971,7 +2995,7 @@
       "start_cohort": "fall 2027",
       "application_window": "Apply Aug 9, 2027 to Aug 12, 2027",
       "note": "Four days to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-arizona-2027-08-09"
     },
     {
       "employer": "Northwell Health",
@@ -2983,7 +3007,7 @@
       "start_cohort": "October 25, 2027",
       "application_window": "Apply Aug 11, 2027 to Aug 13, 2027",
       "note": "For new graduates and experienced RNs. Which units take part (emergency, critical care, pediatrics, operating room, oncology) differs per round. Three days to apply.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#northwell-health-2027-08-11"
     },
     {
       "employer": "AdventHealth",
@@ -2995,7 +3019,7 @@
       "start_cohort": "October to December 2027",
       "application_window": "Apply Aug 16, 2027 to Aug 23, 2027",
       "note": "One week to apply, for its hospitals in and around Orlando, AdventHealth for Children and AdventHealth for Women included.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-orlando-2027-08-16"
     },
     {
       "employer": "Nicklaus Children's Hospital",
@@ -3007,7 +3031,7 @@
       "start_cohort": "November 8, 2027",
       "application_window": "Apply Aug 29, 2027 to Sep 6, 2027",
       "note": "Applications can be sent on these days only.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#nicklaus-childrens-hospital-2027-08-29"
     },
     {
       "employer": "Kaiser Permanente",
@@ -3017,9 +3041,9 @@
       "opens": "2027-08-30",
       "closes": "2027-09-09",
       "start_cohort": "November 8, 2027",
-      "application_window": "Apply Aug 30, 2027 to Sep 9, 2027",
-      "note": "Clinic jobs, for nurses with less than 12 months of RN experience. RN license needed by October 29. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Aug 30, 2027 to Sep 9, 2027 at 8:59 pm PT",
+      "note": "Clinic jobs, for nurses with less than 12 months of RN experience. RN license needed by October 29.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-georgia-2027-08-30"
     },
     {
       "employer": "Driscoll Children's Hospital",
@@ -3031,7 +3055,7 @@
       "start_cohort": "February 2028",
       "application_window": "Apply Sep 1, 2027 to Sep 30, 2027",
       "note": "Asks for a cover letter on why pediatrics, a resume and a transcript. The same days every year.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#driscoll-childrens-hospital-corpus-christi-2027-09-01"
     },
     {
       "employer": "Munson Healthcare",
@@ -3043,7 +3067,7 @@
       "start_cohort": "February 2028",
       "application_window": "Apply Sep 1, 2027 to Nov 30, 2027",
       "note": "For its critical care residency. The first interview is by phone.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#munson-healthcare-2027-09-01"
     },
     {
       "employer": "Kaiser Permanente",
@@ -3053,9 +3077,9 @@
       "opens": "2027-09-20",
       "closes": "2027-09-27",
       "start_cohort": "November 15, 2027",
-      "application_window": "Apply Sep 20, 2027 to Sep 27, 2027",
-      "note": "Clinic jobs, for graduates of the last two years. RN license needed by November 5. Closes at 8:59 p.m. Pacific time.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Sep 20, 2027 to Sep 27, 2027 at 8:59 pm PT",
+      "note": "Clinic jobs, for graduates of the last two years. RN license needed by November 5.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-mid-atlantic-2027-09-20"
     },
     {
       "employer": "VA Greater Los Angeles",
@@ -3065,9 +3089,9 @@
       "opens": "2027-10-01",
       "closes": "2027-10-07",
       "start_cohort": "March 20, 2028",
-      "application_window": "Apply Oct 1, 2027 to Oct 7, 2027",
-      "note": "Opens at 10 a.m. and closes on this day or once 120 people have applied. For US citizens.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "application_window": "Apply Oct 1, 2027 at 10 am PT to Oct 7, 2027 at 11:59 pm PT",
+      "note": "Closes earlier if 120 people apply. For US citizens.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-greater-los-angeles-2027-10-01"
     },
     {
       "employer": "Driscoll Children's Hospital",
@@ -3079,7 +3103,7 @@
       "start_cohort": "February 2028",
       "application_window": "Apply Oct 1, 2027 to Oct 31, 2027",
       "note": "Asks for a cover letter on why pediatrics, a resume and a transcript. The same days every year.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#driscoll-childrens-hospital-rio-grande-valley-2027-10-01"
     },
     {
       "employer": "Renown Health",
@@ -3091,7 +3115,7 @@
       "start_cohort": "January or March 2028",
       "application_window": "Apply Oct 15, 2027 to Oct 24, 2027",
       "note": "The program lists December and January graduates for this round. Search for job 184600 during the window.",
-      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#renown-health-2027-10-15"
     }
   ]
 }
