@@ -1,6 +1,6 @@
 # 2027 US Nursing Sign-On Bonuses, Specialty Pay & Hospital Clawback Dataset
 
-**What 28 hospitals and public employers, and 12 contracts for nurses from abroad, make a nurse pay back for leaving early, read by [NursingJobs.Now](https://nursingjobs.now/nurse-contracts?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027) from the contracts and the hospitals' own published rules.** With them: what a sign-on bonus is worth after tax in 9 kinds of nursing work, the 29 state and federal laws on such contracts (California's applies to contracts signed from January 1, 2027), and 131 nurse residency application windows for 2027.
+**What 28 hospitals and public employers, and 12 contracts for nurses from abroad, make a nurse pay back for leaving early, read by [NursingJobs.Now](https://nursingjobs.now/nurse-contracts?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027) from the contracts and the hospitals' own published rules.** With them: what a sign-on bonus is worth after tax in 9 kinds of nursing work, the 29 state and federal laws on such contracts (California's applies to contracts signed from January 1, 2027), and 138 nurse residency application windows for 2027.
 
 Jump to: [repayment by hospital](#what-each-hospital-asks-back), [contracts for nurses from abroad](#contracts-for-nurses-from-abroad), [bonus and pay by specialty](#2027-specialty-sign-on-bonus--net-pay-benchmarks), [residency deadlines](#nurse-residency-application-dates-for-2027), [files](#files-included)
 
@@ -81,16 +81,19 @@ Each amount is the most the contract can ask from a nurse who leaves at that poi
 
 ## Nurse Residency Application Dates for 2027
 
-40 of them, first the ones to apply to now by their last day, then the ones that open next, read on 2026-12-30. All 131 are in `q1-2027-nurse-residency-deadlines.csv`, and every hospital by state, kept current, at [nursingjobs.now/nurse-residency-deadlines](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027).
+40 of them, first the ones to apply to now by their last day, then the ones that open next, read on 2026-12-30. All 138 are in `q1-2027-nurse-residency-deadlines.csv`, and every hospital by state, kept current, at [nursingjobs.now/nurse-residency-deadlines](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027).
 
 | Health System | Location | Application Window | Cohort Start |
 |---|---|---|---|
+| CommonSpirit Health | Chattanooga, TN | Open now, apply by Dec 31, 2026 | February 15, 2027 |
 | VA Altoona | Altoona, PA | Apply by Dec 31, 2026 | March 1, 2027 |
 | VA Southern Nevada | Las Vegas, NV | Apply by Dec 31, 2026 | late July 2027 |
 | MedStar Georgetown University Hospital | Washington, DC | Apply by Jan 1, 2027 | February 2027 |
 | MedStar Washington Hospital Center | Washington, DC | Apply by Jan 1, 2027 | February 2027 |
 | Eisenhower Health | Rancho Mirage, CA | Open now, apply by Jan 8, 2027 | February 22, 2027 |
 | MUSC Health | Charleston, SC | Apply by Jan 13, 2027 | Spring 2027 |
+| CommonSpirit Health | Nebraska and Iowa | Apply by Jan 14, 2027 | February 2027 |
+| CommonSpirit Health | Bismarck, ND | Apply by Jan 21, 2027 | February 2027 |
 | VA Salt Lake City | Salt Lake City, UT | Apply by Jan 29, 2027 | March 22, 2027 |
 | Sentara Health | Virginia and North Carolina | Open now, apply by Jan 31, 2027 | 2027 |
 | AdventHealth | Daytona Beach area and Tavares, FL | Open now, apply by Feb 5, 2027 | January or March 2027 |
@@ -99,13 +102,17 @@ Each amount is the most the contract can ask from a nurse who leaves at that poi
 | VA Madison | Madison, WI | Apply by Feb 19, 2027 | August 23, 2027 |
 | VA Boise | Boise, ID | Apply by Feb 26, 2027 | July 25, 2027 |
 | AdventHealth | Tampa Bay area and west Florida | Open now, apply by Mar 15, 2027 | April 19, May 17 or June 28, 2027 |
+| CommonSpirit Health | Nebraska and Iowa | Apply by Mar 26, 2027 | April 2027 |
 | VA Boston | Boston, MA | Apply by Apr 1, 2027 | September 7, 2027 |
 | VA Southern Arizona | Tucson, AZ | Apply by Apr 1, 2027 | August 2027 |
 | Inova | Northern Virginia | Open now, apply by Apr 30, 2027 | See posting |
 | Atrium Health Wake Forest Baptist | Winston-Salem area, NC | Open now, apply by May 1, 2027 | June to October 2027 |
 | AdventHealth | Ocala, FL | Open now, apply by May 14, 2027 | April to June 2027 |
 | VA Montana | Montana | Apply by May 21, 2027 | October 11, 2027 |
+| CommonSpirit Health | Bismarck, ND | Apply by May 27, 2027 | June 2027 |
 | VA Salt Lake City | Salt Lake City, UT | Apply by Jun 11, 2027 | July 26, 2027 |
+| CommonSpirit Health | Nebraska and Iowa | Apply by Jun 18, 2027 | July 2027 |
+| CommonSpirit Health | Bismarck, ND | Apply by Sep 3, 2027 | October 2027 |
 | VA Tennessee Valley | Nashville and Murfreesboro, TN | Apply Jan 1, 2027 to Jan 31, 2027 | mid-August 2027 |
 | St. Jude Children's Research Hospital | Memphis, TN | Apply Jan 1, 2027 to Feb 1, 2027 | late June 2027 |
 | VA Chicago | Chicago, IL | Apply Jan 1, 2027 to May 14, 2027 | September 2027 |
@@ -118,20 +125,13 @@ Each amount is the most the contract can ask from a nurse who leaves at that poi
 | Atrium Health Navicent | Macon, GA | Apply Jan 4, 2027 to May 1, 2027 | June to October 2027 |
 | CommonSpirit Health | Sacramento and Grass Valley, CA | Applications open Jan 5, 2027 | April 5, 2027 |
 | Renown Health | Reno, NV | Apply Jan 8, 2027 to Jan 17, 2027 | March 1 or May 10, 2027 |
-| Providence | Anchorage, AK | Applications open Jan 11, 2027 | July 16, 2027 |
-| UCSF Health | San Francisco, CA | Apply Jan 11, 2027 to Jan 18, 2027 | April 12, 2027 |
-| Kaiser Permanente | Georgia | Apply Jan 11, 2027 to Jan 20, 2027 | March 15, 2027 |
-| Vanderbilt University Medical Center | Nashville, TN | Apply Jan 13, 2027 to Feb 15, 2027 | July 19 or July 26, 2027 |
-| Children's National Hospital | Washington, DC | Apply Jan 16, 2027 to Jan 24, 2027 | summer 2027 |
-| Children's Health | Dallas, TX | Apply Jan 18, 2027 to Jan 27, 2027 | July 2027 |
-| Cook Children's | Fort Worth, TX | Apply Jan 19, 2027 to Feb 2, 2027 | July 12, 2027 |
 
 ## Files Included
 
 1. `specialty-sign-on-bonus-benchmarks-2027.csv` (459 rows): 9 nursing tracks across all 50 US states + DC, with BLS OEWS hourly & annual medians, Nurse Licensure Compact (NLC) status, endorsement fees, state stay-or-pay statute flags, net bonus math, and deep links to live job pages.
 2. `hospital-sign-on-clawback-contracts-2027.csv` (40 rows): Real named US hospital and agency repayment agreements, showing max asked, commitment length, and exact dollar amounts owed if leaving after 6, 12, 18, and 24 months.
 3. `state-nursing-clawback-laws-2027.csv` (29 rows): Statutory rules restricting nurse sign-on bonus and training repayment agreements (TRAPs), with legal citations and plain-English summaries.
-4. `q1-2027-nurse-residency-deadlines.csv` (131 rows): Upcoming 2027 hospital nurse residency application windows read from hospital career pages.
+4. `q1-2027-nurse-residency-deadlines.csv` (138 rows): Upcoming 2027 hospital nurse residency application windows read from hospital career pages.
 5. `nursing-sign-on-bonuses-2027.json`: Combined structured JSON for scripts, notebooks, and AI assistants.
 
 ## Related Open Nursing Tools & Datasets

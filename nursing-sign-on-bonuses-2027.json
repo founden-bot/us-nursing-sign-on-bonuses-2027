@@ -11,7 +11,7 @@
     "tracks": 9,
     "hospital_contracts": 40,
     "stay_or_pay_rules": 29,
-    "upcoming_residency_windows": 131
+    "upcoming_residency_windows": 138
   },
   "tracks": [
     {
@@ -1438,6 +1438,18 @@
   ],
   "residency_windows": [
     {
+      "employer": "CommonSpirit Health",
+      "employer_slug": "commonspirit-health",
+      "state_code": "TN",
+      "place": "Chattanooga, TN",
+      "opens": "2026-10-05",
+      "closes": "2026-12-31",
+      "start_cohort": "February 15, 2027",
+      "application_window": "Open now, apply by Dec 31, 2026",
+      "note": "At CommonSpirit Memorial. Interviews run through January 8. The July program takes applications from February to early June, with no day given yet.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+    },
+    {
       "employer": "VA Altoona",
       "employer_slug": "va-altoona",
       "state_code": "PA",
@@ -1507,6 +1519,30 @@
       "start_cohort": "Spring 2027",
       "application_window": "Apply by Jan 13, 2027",
       "note": "Open now for intensive care, emergency, the children's heart center, Meduflex, intensive outpatient and perioperative units.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+    },
+    {
+      "employer": "CommonSpirit Health",
+      "employer_slug": "commonspirit-health",
+      "state_code": "NE",
+      "place": "Nebraska and Iowa",
+      "opens": "",
+      "closes": "2027-01-14",
+      "start_cohort": "February 2027",
+      "application_window": "Apply by Jan 14, 2027",
+      "note": "At the CHI Health hospitals. Applications are read as they come in, so the first to apply are interviewed first.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+    },
+    {
+      "employer": "CommonSpirit Health",
+      "employer_slug": "commonspirit-health",
+      "state_code": "ND",
+      "place": "Bismarck, ND",
+      "opens": "",
+      "closes": "2027-01-21",
+      "start_cohort": "February 2027",
+      "application_window": "Apply by Jan 21, 2027",
+      "note": "At CHI St. Alexius Health. You must have less than 12 months of experience as an RN.",
       "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
     },
     {
@@ -1606,6 +1642,18 @@
       "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
     },
     {
+      "employer": "CommonSpirit Health",
+      "employer_slug": "commonspirit-health",
+      "state_code": "NE",
+      "place": "Nebraska and Iowa",
+      "opens": "",
+      "closes": "2027-03-26",
+      "start_cohort": "April 2027",
+      "application_window": "Apply by Mar 26, 2027",
+      "note": "At the CHI Health hospitals. Applications are read as they come in, so the first to apply are interviewed first.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+    },
+    {
       "employer": "VA Boston",
       "employer_slug": "va-boston",
       "state_code": "MA",
@@ -1678,6 +1726,18 @@
       "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
     },
     {
+      "employer": "CommonSpirit Health",
+      "employer_slug": "commonspirit-health",
+      "state_code": "ND",
+      "place": "Bismarck, ND",
+      "opens": "",
+      "closes": "2027-05-27",
+      "start_cohort": "June 2027",
+      "application_window": "Apply by May 27, 2027",
+      "note": "At CHI St. Alexius Health. You must have less than 12 months of experience as an RN.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+    },
+    {
       "employer": "VA Salt Lake City",
       "employer_slug": "va-salt-lake-city",
       "state_code": "UT",
@@ -1687,6 +1747,30 @@
       "start_cohort": "July 26, 2027",
       "application_window": "Apply by Jun 11, 2027",
       "note": "Five places, for BSN graduates. Applications are read as they arrive and can close before this day.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+    },
+    {
+      "employer": "CommonSpirit Health",
+      "employer_slug": "commonspirit-health",
+      "state_code": "NE",
+      "place": "Nebraska and Iowa",
+      "opens": "",
+      "closes": "2027-06-18",
+      "start_cohort": "July 2027",
+      "application_window": "Apply by Jun 18, 2027",
+      "note": "At the CHI Health hospitals. Applications are read as they come in, so the first to apply are interviewed first.",
+      "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
+    },
+    {
+      "employer": "CommonSpirit Health",
+      "employer_slug": "commonspirit-health",
+      "state_code": "ND",
+      "place": "Bismarck, ND",
+      "opens": "",
+      "closes": "2027-09-03",
+      "start_cohort": "October 2027",
+      "application_window": "Apply by Sep 3, 2027",
+      "note": "At CHI St. Alexius Health. You must have less than 12 months of experience as an RN.",
       "residency_page_url": "https://nursingjobs.now/nurse-residency-deadlines"
     },
     {
