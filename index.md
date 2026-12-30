@@ -1,6 +1,6 @@
 # 2027 US Nursing Sign-On Bonuses, Specialty Pay & Hospital Clawback Dataset
 
-**What 28 hospitals and public employers, and 12 contracts for nurses from abroad, make a nurse pay back for leaving early, read by [NursingJobs.Now](https://nursingjobs.now/nurse-contracts?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027) from the contracts and the hospitals' own published rules.** With them: what a sign-on bonus is worth after tax in 9 kinds of nursing work, the 29 state and federal laws on such contracts (California's applies to contracts signed from January 1, 2027), and 138 nurse residency application windows for 2027.
+**What 28 hospitals and public employers, and 12 contracts for nurses from abroad, make a nurse pay back for leaving early, read by [NursingJobs.Now](https://nursingjobs.now/nurse-contracts?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027) from the contracts and the hospitals' own published rules.** With them: what a sign-on bonus is worth after tax in 9 kinds of nursing work, the 29 state and federal laws on such contracts (California's applies to contracts signed from January 1, 2027), and 140 nurse residency application windows for 2027.
 
 Jump to: [repayment by hospital](#what-each-hospital-asks-back), [contracts for nurses from abroad](#contracts-for-nurses-from-abroad), [bonus and pay by specialty](#2027-specialty-sign-on-bonus--net-pay-benchmarks), [residency deadlines](#nurse-residency-application-dates-for-2027), [files](#files-included)
 
@@ -81,57 +81,57 @@ Each amount is the most the contract can ask from a nurse who leaves at that poi
 
 ## Nurse Residency Application Dates for 2027
 
-40 of them, first the ones to apply to now by their last day, then the ones that open next, read on 2026-12-30. All 138 are in `q1-2027-nurse-residency-deadlines.csv`, and every hospital by state, kept current, at [nursingjobs.now/nurse-residency-deadlines](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027).
+40 of them, first the ones to apply to now by their last day, then the ones that open next, read on 2026-12-30. All 140 are in `q1-2027-nurse-residency-deadlines.csv`, and every hospital by state, kept current, at [nursingjobs.now/nurse-residency-deadlines](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027).
 
 | Health System | Location | Application Window | Cohort Start |
 |---|---|---|---|
-| CommonSpirit Health | Chattanooga, TN | Open now, apply by Dec 31, 2026 | February 15, 2027 |
-| VA Altoona | Altoona, PA | Apply by Dec 31, 2026 | March 1, 2027 |
-| VA Southern Nevada | Las Vegas, NV | Apply by Dec 31, 2026 | late July 2027 |
-| MedStar Georgetown University Hospital | Washington, DC | Apply by Jan 1, 2027 | February 2027 |
-| MedStar Washington Hospital Center | Washington, DC | Apply by Jan 1, 2027 | February 2027 |
-| Eisenhower Health | Rancho Mirage, CA | Open now, apply by Jan 8, 2027 | February 22, 2027 |
-| MUSC Health | Charleston, SC | Apply by Jan 13, 2027 | Spring 2027 |
-| CommonSpirit Health | Nebraska and Iowa | Apply by Jan 14, 2027 | February 2027 |
-| CommonSpirit Health | Bismarck, ND | Apply by Jan 21, 2027 | February 2027 |
-| VA Salt Lake City | Salt Lake City, UT | Apply by Jan 29, 2027 | March 22, 2027 |
-| Sentara Health | Virginia and North Carolina | Open now, apply by Jan 31, 2027 | 2027 |
-| AdventHealth | Daytona Beach area and Tavares, FL | Open now, apply by Feb 5, 2027 | January or March 2027 |
-| AdventHealth | Ocala, FL | Open now, apply by Feb 5, 2027 | February or March 2027 |
-| MUSC Health | Charleston, SC | Apply by Feb 17, 2027 | Spring 2027 |
-| VA Madison | Madison, WI | Apply by Feb 19, 2027 | August 23, 2027 |
-| VA Boise | Boise, ID | Apply by Feb 26, 2027 | July 25, 2027 |
-| AdventHealth | Tampa Bay area and west Florida | Open now, apply by Mar 15, 2027 | April 19, May 17 or June 28, 2027 |
-| CommonSpirit Health | Nebraska and Iowa | Apply by Mar 26, 2027 | April 2027 |
-| VA Boston | Boston, MA | Apply by Apr 1, 2027 | September 7, 2027 |
-| VA Southern Arizona | Tucson, AZ | Apply by Apr 1, 2027 | August 2027 |
-| Inova | Northern Virginia | Open now, apply by Apr 30, 2027 | See posting |
-| Atrium Health Wake Forest Baptist | Winston-Salem area, NC | Open now, apply by May 1, 2027 | June to October 2027 |
-| AdventHealth | Ocala, FL | Open now, apply by May 14, 2027 | April to June 2027 |
-| VA Montana | Montana | Apply by May 21, 2027 | October 11, 2027 |
-| CommonSpirit Health | Bismarck, ND | Apply by May 27, 2027 | June 2027 |
-| VA Salt Lake City | Salt Lake City, UT | Apply by Jun 11, 2027 | July 26, 2027 |
-| CommonSpirit Health | Nebraska and Iowa | Apply by Jun 18, 2027 | July 2027 |
-| CommonSpirit Health | Bismarck, ND | Apply by Sep 3, 2027 | October 2027 |
-| VA Tennessee Valley | Nashville and Murfreesboro, TN | Apply Jan 1, 2027 to Jan 31, 2027 | mid-August 2027 |
-| St. Jude Children's Research Hospital | Memphis, TN | Apply Jan 1, 2027 to Feb 1, 2027 | late June 2027 |
-| VA Chicago | Chicago, IL | Apply Jan 1, 2027 to May 14, 2027 | September 2027 |
-| Kaiser Permanente | Northern California | Apply Jan 3, 2027 to Jan 5, 2027 | April 5, 2027 |
-| Nicklaus Children's Hospital | Miami, FL | Apply Jan 3, 2027 to Jan 10, 2027 | March 8, 2027 |
-| Keck Medicine of USC | Los Angeles, CA | Apply Jan 4, 2027 to Jan 10, 2027 | April 5, 2027 |
-| Pomona Valley Hospital Medical Center | Pomona, CA | Apply Jan 4, 2027 to Jan 10, 2027 | March 22, 2027 |
-| AdventHealth | Daytona Beach area and Tavares, FL | Apply Jan 4, 2027 to Apr 30, 2027 | May or June 2027 |
-| Atrium Health | Charlotte area, NC | Apply Jan 4, 2027 to May 1, 2027 | June to October 2027 |
-| Atrium Health Navicent | Macon, GA | Apply Jan 4, 2027 to May 1, 2027 | June to October 2027 |
-| CommonSpirit Health | Sacramento and Grass Valley, CA | Applications open Jan 5, 2027 | April 5, 2027 |
-| Renown Health | Reno, NV | Apply Jan 8, 2027 to Jan 17, 2027 | March 1 or May 10, 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-tennessee-2026-10-05) | Chattanooga, TN | Open now, apply by Dec 31, 2026 | February 15, 2027 |
+| [VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-altoona-2026-12-31) | Altoona, PA | Apply by Dec 31, 2026 | March 1, 2027 |
+| [VA Southern Nevada](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-southern-nevada-2026-12-31) | Las Vegas, NV | Apply by Dec 31, 2026 at 5 pm PT | late July 2027 |
+| [MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#medstar-health-georgetown-2027-01-01) | Washington, DC | Apply by Jan 1, 2027 | February 2027 |
+| [MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#medstar-health-washington-hospital-center-2027-01-01) | Washington, DC | Apply by Jan 1, 2027 | February 2027 |
+| [ChristianaCare](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#christianacare-2027-01-05) | Newark, DE | Apply by Jan 5, 2027 | February 1 to August 30, 2027 |
+| [Eisenhower Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#eisenhower-health-2026-12-28) | Rancho Mirage, CA | Open now, apply by Jan 8, 2027 | February 22, 2027 |
+| [MUSC Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#musc-health-2027-01-13) | Charleston, SC | Apply by Jan 13, 2027 | Spring 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-nebraska-2027-01-14) | Nebraska and Iowa | Apply by Jan 14, 2027 | February 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-dakota-2027-01-21) | Bismarck, ND | Apply by Jan 21, 2027 | February 2027 |
+| [VA Salt Lake City](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-salt-lake-city-2027-01-29) | Salt Lake City, UT | Apply by Jan 29, 2027 | March 22, 2027 |
+| [Sentara Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#sentara-health-2026-11-01) | Virginia and North Carolina | Open now, apply by Jan 31, 2027 | 2027 |
+| [AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-daytona-2026-10-05) | Daytona Beach area and Tavares, FL | Open now, apply by Feb 5, 2027 | January or March 2027 |
+| [AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-ocala-2026-10-19) | Ocala, FL | Open now, apply by Feb 5, 2027 | February or March 2027 |
+| [MUSC Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#musc-health-2027-02-17) | Charleston, SC | Apply by Feb 17, 2027 | Spring 2027 |
+| [VA Madison](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-madison-2027-02-19) | Madison, WI | Apply by Feb 19, 2027 | August 23, 2027 |
+| [VA Boise](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-boise-2027-02-26) | Boise, ID | Apply by Feb 26, 2027 | July 25, 2027 |
+| [AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-west-florida-2026-12-15) | Tampa Bay area and west Florida | Open now, apply by Mar 15, 2027 | April 19, May 17 or June 28, 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-nebraska-2027-03-26) | Nebraska and Iowa | Apply by Mar 26, 2027 | April 2027 |
+| [VA Boston](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-boston-2027-04-01) | Boston, MA | Apply by Apr 1, 2027 | September 7, 2027 |
+| [VA Southern Arizona](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-southern-arizona-2027-04-01) | Tucson, AZ | Apply by Apr 1, 2027 | August 2027 |
+| [Inova](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#inova-2026-12-15) | Northern Virginia | Open now, apply by Apr 30, 2027 | See posting |
+| [Atrium Health Wake Forest Baptist](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#advocate-health-triad-2026-12-21) | Winston-Salem area, NC | Open now, apply by May 1, 2027 | June to October 2027 |
+| [AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-ocala-2026-12-21) | Ocala, FL | Open now, apply by May 14, 2027 | April to June 2027 |
+| [VA Montana](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-montana-2027-05-21) | Montana | Apply by May 21, 2027 | October 11, 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-dakota-2027-05-27) | Bismarck, ND | Apply by May 27, 2027 | June 2027 |
+| [VA Salt Lake City](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-salt-lake-city-2027-06-11) | Salt Lake City, UT | Apply by Jun 11, 2027 | July 26, 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-nebraska-2027-06-18) | Nebraska and Iowa | Apply by Jun 18, 2027 | July 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-dakota-2027-09-03) | Bismarck, ND | Apply by Sep 3, 2027 | October 2027 |
+| [VA Tennessee Valley](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-tennessee-valley-2027-01-01) | Nashville and Murfreesboro, TN | Apply Jan 1, 2027 to Jan 31, 2027 | mid-August 2027 |
+| [St. Jude Children's Research Hospital](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#st-jude-childrens-research-hospital-2027-01-01) | Memphis, TN | Apply Jan 1, 2027 to Feb 1, 2027 | late June 2027 |
+| [VA Chicago](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#va-chicago-2027-01-01) | Chicago, IL | Apply Jan 1, 2027 to May 14, 2027 | September 2027 |
+| [Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#kaiser-permanente-northern-california-2027-01-03) | Northern California | Apply Jan 3, 2027 to Jan 5, 2027 at 8:59 pm PT | April 5, 2027 |
+| [Nicklaus Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#nicklaus-childrens-hospital-2027-01-03) | Miami, FL | Apply Jan 3, 2027 to Jan 10, 2027 | March 8, 2027 |
+| [Keck Medicine of USC](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#keck-medicine-of-usc-2027-01-04) | Los Angeles, CA | Apply Jan 4, 2027 to Jan 10, 2027 | April 5, 2027 |
+| [Pomona Valley Hospital Medical Center](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#pomona-valley-hospital-medical-center-2027-01-04) | Pomona, CA | Apply Jan 4, 2027 to Jan 10, 2027 | March 22, 2027 |
+| [AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#adventhealth-daytona-2027-01-04) | Daytona Beach area and Tavares, FL | Apply Jan 4, 2027 to Apr 30, 2027 | May or June 2027 |
+| [Atrium Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#advocate-health-charlotte-2027-01-04) | Charlotte area, NC | Apply Jan 4, 2027 to May 1, 2027 | June to October 2027 |
+| [Atrium Health Navicent](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#advocate-health-macon-2027-01-04) | Macon, GA | Apply Jan 4, 2027 to May 1, 2027 | June to October 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=open-data&utm_campaign=sign-on-bonuses-2027#commonspirit-health-california-sacramento-2027-01-05) | Sacramento and Grass Valley, CA | Applications open Jan 5, 2027, no deadline given | April 5, 2027 |
 
 ## Files Included
 
 1. `specialty-sign-on-bonus-benchmarks-2027.csv` (459 rows): 9 nursing tracks across all 50 US states + DC, with BLS OEWS hourly & annual medians, Nurse Licensure Compact (NLC) status, endorsement fees, state stay-or-pay statute flags, net bonus math, and deep links to live job pages.
 2. `hospital-sign-on-clawback-contracts-2027.csv` (40 rows): Real named US hospital and agency repayment agreements, showing max asked, commitment length, and exact dollar amounts owed if leaving after 6, 12, 18, and 24 months.
 3. `state-nursing-clawback-laws-2027.csv` (29 rows): Statutory rules restricting nurse sign-on bonus and training repayment agreements (TRAPs), with legal citations and plain-English summaries.
-4. `q1-2027-nurse-residency-deadlines.csv` (138 rows): Upcoming 2027 hospital nurse residency application windows read from hospital career pages.
+4. `q1-2027-nurse-residency-deadlines.csv` (140 rows): Upcoming 2027 hospital nurse residency application windows read from hospital career pages.
 5. `nursing-sign-on-bonuses-2027.json`: Combined structured JSON for scripts, notebooks, and AI assistants.
 
 ## Related Open Nursing Tools & Datasets
